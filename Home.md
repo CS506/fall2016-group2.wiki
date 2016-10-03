@@ -3,7 +3,7 @@ Welcome to the fall2016-group2 wiki!
 #Metrics
 
 ##Requirements
-* Understandability
+* [Understandability](https://github.com/CS506/fall2016-group2/wiki/Understandability)
 * Prioritization
 * Testability
 
