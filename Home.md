@@ -5,7 +5,7 @@ Welcome to the fall2016-group2 wiki!
 ##Requirements
 * [Understandability](https://github.com/CS506/fall2016-group2/wiki/Understandability)
 * [Prioritization](https://github.com/CS506/fall2016-group2/wiki/Prioritization)
-* Testability
+* [Testability](https://github.com/CS506/fall2016-group2/wiki/Testability)
 
 ##Design
 * Sufficiency
