@@ -13,6 +13,6 @@ Welcome to the fall2016-group2 wiki!
 * Understandability
 
 ##Implementation
-* Efficiency
-* Reliability
+* [Efficiency](https://github.com/CS506/fall2016-group2/wiki/Efficiency)
+* [Reliability](https://github.com/CS506/fall2016-group2/wiki/Reliability)
 * Security
