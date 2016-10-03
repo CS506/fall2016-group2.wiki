@@ -10,7 +10,7 @@ Welcome to the fall2016-group2 wiki!
 ##Design
 * [Sufficiency](https://github.com/CS506/fall2016-group2/wiki/Sufficiency)
 * [Space Efficiency](https://github.com/CS506/fall2016-group2/wiki/Space-Efficiency)
-* Understandability
+* [Understandibility](https://github.com/CS506/fall2016-group2/wiki/Design-Understandibility)
 
 ##Implementation
 * [Efficiency](https://github.com/CS506/fall2016-group2/wiki/Efficiency)
