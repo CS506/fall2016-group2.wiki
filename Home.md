@@ -8,8 +8,8 @@ Welcome to the fall2016-group2 wiki!
 * [Testability](https://github.com/CS506/fall2016-group2/wiki/Testability)
 
 ##Design
-* Sufficiency
-* Space Efficiency
+* [Sufficiency](https://github.com/CS506/fall2016-group2/wiki/Sufficiency)
+* [Space Efficiency](https://github.com/CS506/fall2016-group2/wiki/Space-Efficiency)
 * Understandability
 
 ##Implementation
