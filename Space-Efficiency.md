@@ -1,11 +1,10 @@
 ###How we are defining it
-Space Efficiency is defined by how much white space our design diagrams take up on 8.5 x 11 printer paper.
+Space Efficiency is defined as a ratio between the size of a design document (i.e. diagrams and models) and the number of requirements. The idea is that as the number of requirements changes, the scope of design.
 
 ###How we are measuring it
-We are measuring space efficiency by a percent that shows a ratio of the square inches of free whitespace to total square inches of printer paper.
+We are measuring space efficiency by counting the number of kilobyte in an xml file and dividing that by the total number of requirements.
 
-8.5 * 11 = 93.5 square inch
-score = (square inches free whitespace / 93.5 square inch) * 100
+Space Efficiency = (# of XML lines / # of requirements) * 100
 
 ###How we are using it
-The more whitespace the easier design diagrams are to read, so we are aiming for a high score and will strive for the highest possible score throughout the project.
+Our goal is to minimize the scope of design as requirements change.
