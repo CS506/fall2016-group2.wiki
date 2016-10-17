@@ -1,4 +1,6 @@
-#Implementation Metrics
+* [Efficiency](#efficiency)
+* [Reliability](#reliability)
+* [Security](#security)
 
 ##Efficiency
 ###How we are defining it
