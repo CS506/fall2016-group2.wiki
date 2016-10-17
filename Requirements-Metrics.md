@@ -1,5 +1,5 @@
-* [Understandability](#Understandability)
-* [Prioritization](#Prioritization)
+* [Understandability](#understandability)
+* [Prioritization](#prioritization)
 * [Testability](#testability)
 
 
