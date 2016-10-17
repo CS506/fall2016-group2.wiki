@@ -1,4 +1,7 @@
-#Requirements Metrics
+* [Understandability](##Understandability)
+* [Prioritization](##Prioritization)
+* [Testability](##Testability)
+
 
 ##Understandability
 ###How we are defining it
