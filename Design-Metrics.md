@@ -1,4 +1,6 @@
-#Design Metrics
+* [Sufficiency](#sufficiency)
+* [Space Efficiency](#space-efficiency)
+* [Understandability](#understandability)
 
 ##Sufficiency
 ###How we are defining it
