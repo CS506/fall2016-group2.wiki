@@ -1,5 +1,5 @@
 ###How we are defining it
-We first look at all our requirements and see which ones are testable. A testable requirement has some aspect that can be quantified.
+We first look at all our requirements and see which ones are testable. A testable requirement has some aspect that can be quantified or tracked.
 
 ###How we are measuring it
 We have a percentage from the the number of testable requirements over the total requirements. 
