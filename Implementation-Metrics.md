@@ -14,10 +14,17 @@ We want to minimize network traffic. We will analyze our data models and code to
 
 ##Reliability
 ###How we are defining it
+We are defining reliability as mean time to failure.
+
 ###How we are measuring it
+Allow the application to run with a simulated load, and determine how long it takes the application to fail.
+
 ###How we are using it
+As we find failure points, we will determine the source and fix the problem. Our goal is to minimize mean time to failure.
 
 ##Security
 ###How we are defining it
+
+
 ###How we are measuring it
 ###How we are using it
