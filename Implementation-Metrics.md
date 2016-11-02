@@ -24,7 +24,10 @@ As we find failure points, we will determine the source and fix the problem. Our
 
 ##Security
 ###How we are defining it
-
+Security is defined by the potential for users (or others) to access data they are not authorized to access.
 
 ###How we are measuring it
+Codacy provides a metric of potential security issues with our code. We will analyze our code for potential security failures, and rate how likely those failures are.
+
 ###How we are using it
+When security issues are located, we will fix the issue and reanalyze our code.
