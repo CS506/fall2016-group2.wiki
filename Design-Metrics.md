@@ -14,15 +14,13 @@ Our goal is to have every requirement met by at least one of the design document
 
 ##Space Efficiency
 ###How we are defining it
-Space Efficiency is defined as a ratio between the size of a design document (i.e. diagrams and models) and the number of requirements. The idea is that as the number of requirements changes, the scope of design.
+The size our database and database objects on disk.
 
 ###How we are measuring it
-We are measuring space efficiency by counting the number of kilobyte in an xml file and dividing that by the total number of requirements.
-
-Space Efficiency = (# of XML lines / # of requirements) * 100
+We are using MongoDB's status reporting to determine the size of the database on disk.
 
 ###How we are using it
-Our goal is to minimize the scope of design as requirements change.
+The largest part of our application will be the User and Post databases. We will strive to minimize the size of our database and database objects. We will balance this with performance.
 
 ##Understandability
 ###How we are defining it
