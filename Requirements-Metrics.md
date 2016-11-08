@@ -27,7 +27,7 @@ LP = Total # of Low Priority Requirements
 
 The weight for HP is 1.0, weight for MP is 0.4, weight for LP is 0.1
 
-Prioritization Score = [(HP*0.9) + (MP*0.4) + (LP*0.1)] / Total # of Requirements
+Prioritization Score = [HP(0.9) + MP(0.4) + LP(0.1)] / Total # of Requirements
 
 The closer the score is to 0, means the requirements document has a higher LP.
 The closer the score is to 0.5, means the requirements document has a higher MP.
