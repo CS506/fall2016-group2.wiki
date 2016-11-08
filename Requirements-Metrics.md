@@ -17,16 +17,28 @@ For the Flesch-Kincaid Reading Ease, we try to keep the score between 60.0-70.0 
 
 ##Prioritization
 ###How we are defining it
-We defined prioritization depending on the distribution of high priority, medium, and low priority requirements. The closer the counts for high, medium, and low requirements are to each other, the better our requirements are prioritized.
+We defined prioritization depending on the distribution of high priority, medium, and low priority requirements where each priority has a weight associated with it.
 
 ###How we are measuring it
 We're measuring prioritization with the following formula:
-T = total # of requirements
+HP = Total # of High Priority Requirements
+MP = Total # of Medium Priority Requirements
+LP = Total # of Low Priority Requirements
 
-Prioritization = (T - [|T/3 - # of high| + |T/3 - # of medium| + |T/3 - # of low|] / T) * 100
+The weight for HP is 1.0, weight for MP is 0.4, weight for LP is 0.1
+
+Prioritization Score = [(HP*0.9) + (MP*0.4) + (LP*0.1)] / Total # of Requirements
+
+The closer the score is to 0, means the requirements document has a higher LP.
+The closer the score is to 0.5, means the requirements document has a higher MP.
+The closer the score is to 1, means the requirements document has a higher HP.
+
+This way to measure prioritization was inspired by Thillaikarasi Muthusamy and Seetharaman.K, PhD at Annamalai University.
+See http://airccj.org/CSCP/vol4/csit42805.pdf for reference.
 
 ###How we are using it
-The higher the score, the better our requirements are prioritized. As our project moves along, we will aim for the highest possible score.
+We see that the weights for MP and LP are relatively close and the weight for HP is much farther from the other two. So, achieving a prioritization score between 0.5 and 1 means the requirements document has a good balance of high, medium, and low priority requirements.
+
 
 ##Testability
 ###How we are defining it
