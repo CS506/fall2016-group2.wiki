@@ -13,7 +13,7 @@ We are measuring understandability in requirements with two separate scores. The
 ###How we are using it
 If our Average Grade Score is lower than grade 8, then the requirements understandability is sufficient. We try to maintain this level because the average reading of Americans is grade 8-9. See this article for more detail https://sunlightfoundation.com/blog/2012/05/21/grade-level-congress/
 
-For the Flesch-Kincaid Reading Ease, we try to optimize this to the highest score possible while maintaining our Average Grade Score of lower than grade 8.
+For the Flesch-Kincaid Reading Ease, we try to keep the score between 60.0-70.0 because that is the range for 8th-9th grade reading level. See https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests#Flesch_Reading_Ease for details.
 
 ##Prioritization
 ###How we are defining it
