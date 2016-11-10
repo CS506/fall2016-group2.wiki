@@ -22,12 +22,15 @@ Allow the application to run with a simulated load, and determine how long it ta
 ###How we are using it
 As we find failure points, we will determine the source and fix the problem. Our goal is to minimize mean time to failure.
 
-##Security
+##Robustness
 ###How we are defining it
-Security is defined by the potential for users (or others) to access data they are not authorized to access.
+We define Robustness as an applications ability to handle unexpected errors.
 
 ###How we are measuring it
-Codacy provides a metric of potential security issues with our code. We will analyze our code for potential security failures, and rate how likely those failures are.
+Through code climate we're using a third party software, ESLint, to evaluate Robustness. ESLint reports on the number of potential errors, style issues, and other problems in Javascript systems. Among these is number on Bug Risks.
+
+So, we score Robustness as:
+Robustness Score = (# of Bug Risks / Total # of Issues) * 100
 
 ###How we are using it
-When security issues are located, we will fix the issue and reanalyze our code.
+We want to ensure that our users have the best quality of service experience possible. So, we will aim for as low of a Robustness Score as possible.
