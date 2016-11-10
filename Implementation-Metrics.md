@@ -4,13 +4,20 @@
 
 ##Efficiency
 ###How we are defining it
-Our app uses a client-server model. We are defining efficiency as network efficiency.
+Our app uses a client-server model. So we define efficiency as how well the client and server exchange information.
 
 ###How we are measuring it
-We are analyzing our code to determine how many database accesses are needed for various actions. We can also measure the amount of data transferred.
+We measure efficiency as a ratio between total requests and data (measured in bytes) received.
+This data is automatically measured in browsers such as Google Chrome. Therefore, we can measure efficiency
+for each web page.
+
+To calculate an efficiency score:
+Efficiency = Total # requests / Total # Bytes
+
+We can also use this ratio to approximate how many bytes travel with each request: request / Bytes
 
 ###How we are using it
-We want to minimize network traffic. We will analyze our data models and code to minimize the number of database accesses and data transfer for various actions.
+We want to minimize network traffic to ensure our users fast load times. There is no standard threshold for good network efficiency. Yet, we think it is reasonable to keep our web pages sending no more than 1024 Bytes of data no matter the number of requests. The 1024 Byte threshold was determined based on the small size of our application and information found here http://gamedev.stackexchange.com/questions/101200/packet-size-vs-packet-frequency
 
 ##Reliability
 ###How we are defining it
