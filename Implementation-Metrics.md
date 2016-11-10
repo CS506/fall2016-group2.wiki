@@ -17,7 +17,8 @@ We want to minimize network traffic. We will analyze our data models and code to
 We are defining reliability as mean time to failure.
 
 ###How we are measuring it
-Allow the application to run with a simulated load, and determine how long it takes the application to fail.
+Travis CI records the build history for the tests it runs. We will average the time (in seconds) for failed builds.
+We will calculate our systems Mean Time to Failure at the end of every Friday.
 
 ###How we are using it
 As we find failure points, we will determine the source and fix the problem. Our goal is to minimize mean time to failure.
