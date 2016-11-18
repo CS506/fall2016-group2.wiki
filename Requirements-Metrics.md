@@ -38,4 +38,4 @@ We have a percentage from the the number of testable requirements over the total
 Testability score = (# of testable / # of total requirements) * 100
 
 ###How we are using it
-We are using the score to determine when we need to break requirements into smaller testable pieces.
+We are using the score to determine when we need to break requirements into smaller testable pieces. We believe maintaining a Testability score of 80% or greater is good enough for a small project. So, whenever the Testability score is below 80% we must break some requirements down.
