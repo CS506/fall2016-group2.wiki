@@ -26,7 +26,7 @@ T = total # of requirements
 Prioritization = (T - [|T/3 - # of high| + |T/3 - # of medium| + |T/3 - # of low|]) / T
 
 ###How we are using it
-We want to get prioritization as close to 1.00 (or 100%) as possible as this occurs when the requirements are evenly balanced (the # of high = # of medium = # of low).
+We want to get prioritization as close to 1.00 (or 100%) as possible as this occurs when the requirements are evenly balanced (the # of high = # of medium = # of low). We believe keeping prioritization of at least 80% represents a well balanced set of priorities.
 
 
 ##Testability
