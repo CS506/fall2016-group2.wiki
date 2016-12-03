@@ -32,13 +32,15 @@ As we find failure points, we will determine the source and fix the problem. Our
 
 ##Robustness
 ###How we are defining it
-We define Robustness as an applications ability to handle unexpected errors.
+We look at robustness as a systems ability to prevent errors from occurring.
 
 ###How we are measuring it
-Through code climate we're using a third party software, ESLint, to evaluate Robustness. ESLint reports on the number of potential errors, style issues, and other problems in Javascript systems. Among these is number on Bug Risks.
+Through code climate we're using a third party software, ESLint, to evaluate Robustness. ESLint reports on the number of potential errors, style issues, and other problems in Javascript systems. Among these is number on Bug Risks. The level of Bug Risks can show how prone the system will be to errors.
 
 So, we score Robustness as:
 Robustness Score = (# of Bug Risks / Total # of Issues) * 100
 
+Our method for calculating robustness is the same as the Codacy method for calculating their Error Prone metric.
+
 ###How we are using it
-We want to ensure that our users have the best quality of service experience possible. So, we will aim for as low of a Robustness Score as possible.
+With this metric, the lower the # of Bug Risks, the less likely an error will occur. We want to ensure that our users have the best quality of service experience possible. So, we will aim too keep the robustness score below 50%.
