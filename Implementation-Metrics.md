@@ -19,6 +19,8 @@ We can also use this ratio to approximate how many bytes travel with each reques
 ###How we are using it
 We want to minimize network traffic to ensure our users fast load times. There is no standard threshold for good network efficiency. Yet, we think it is reasonable to keep our web pages sending no more than 1024 Bytes of data no matter the number of requests. The 1024 Byte threshold was determined based on the small size of our application and information found here http://gamedev.stackexchange.com/questions/101200/packet-size-vs-packet-frequency
 
+Recognizing that this application is intended for large number of users, it would be unreasonable to try to meet the 1024 Byte threshold for some of our webpages such as the user dashboard or site home page since a lot of data will be transferred for those pages. In these scenarios, we believe not crossing 121 KiloBytes of data is a good threshold as this is how much data is sent at the twitter.com homepage.
+
 ##Reliability
 ###How we are defining it
 We are defining reliability as mean time to failure.
