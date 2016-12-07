@@ -32,7 +32,8 @@ We want to keep a prioritization score of 80% or greater. Many believe that 20% 
 ##Testability
 ###How we are defining it
 We see testability as a number to show how much effort will be needed to test the system. We say a requirement is testable if it has some real number associated with it. This number should express how a requirement is quantified to some degree.
- See https://en.wikipedia.org/wiki/Software_testability for more detail.
+
+See https://en.wikipedia.org/wiki/Software_testability for more detail.
 
 ###How we are measuring it
 We have a percentage from the the number of testable requirements over the total requirements. 
